@@ -4,72 +4,147 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Girl's Just Wanna Have Fun</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+        }
+
+        header {
+            background-color: #ffd6e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            color: #ff69b4;
+        }
+
+        button {
+            background-color: #ffb6c1;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .produk {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .produk-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .produk-item {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            background-color: #ffd6e0;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
 </head>
+
 <body>
 
     <!-- HEADER -->
     <header>
-        <div id="logo">
-            <img src="logo.png" alt="Logo Girl's Just Wanna Have Fun" width="100">
-        </div>
+        <img src="https://i.pinimg.com/webp/736x/cf/45/2e/cf452ea5bc22a01c5a304ac2ee307012.webp" alt="Logo Toko" width="100">
 
         <nav>
             <ul>
-                <li><a href="#home">Home</a></li>
+                <li><a href="#">Home</a></li>
                 <li><a href="#produk">Produk</a></li>
-                <li><a href="#kategori">Kategori</a></li>
-                <li><a href="#keranjang">Keranjang</a></li>
+                <li><a href="#">Kategori</a></li>
+                <li><a href="#">Keranjang</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- MAIN -->
-    <main>
+    <!-- HERO -->
+    <section class="hero">
+        <img src="https://i.pinimg.com/webp/1200x/45/22/a9/4522a9bb4624ff37e1f00f6b1df1d0d9.webp" alt="Banner" width="100%">
+        <h2>Selamat Datang di Girl's Just Wanna Have Fun</h2>
+        <p>Outfit gemes, lucu, dan stylish 💕</p>
+        <button>Belanja Sekarang</button>
+    </section>
 
-        <!-- HERO SECTION -->
-        <section id="home" class="hero">
-            <img src="banner.png" alt="Banner Toko Girl's Just Wanna Have Fun" width="100%">
-            <h2>Selamat Datang di Girl's Just Wanna Have Fun</h2>
-            <p>Temukan outfit gemes dan stylish favoritmu!</p>
-            <button>Belanja Sekarang</button>
-        </section>
+    <!-- PRODUK -->
+    <section id="produk" class="produk">
+        <h2>Produk Unggulan</h2>
 
-        <!-- PRODUK -->
-        <section id="produk" class="produk">
-            <h2>Produk Unggulan</h2>
+        <div class="produk-list">
 
-            <div class="produk-list">
-
-                <!-- PRODUK 1 -->
-                <div class="produk-item">
-                    <img src="produk 1.jpg" alt="Hoodie Gemes" width="200">
-                    <h3>Hoodie Gemes</h3>
-                    <p>Rp 180.000</p>
-                    <button>Tambah ke Keranjang</button>
-                </div>
-
-                <!-- PRODUK 2 -->
-                <div class="produk-item">
-                    <img src="produk 2.jpg" alt="Rok Pendek Gemes" width="200">
-                    <h3>Rok Pendek Gemes</h3>
-                    <p>Rp 120.000</p>
-                    <button>Tambah ke Keranjang</button>
-                </div>
-
+            <!-- Hoodie -->
+            <div class="produk-item">
+                <img src="https://i.pinimg.com/736x/80/b7/1f/80b71f4486285bb4670ee42277ffcb2f.jpg" alt="Hoodie Gemes" width="100%">
+                <h3>Hoodie Gemes</h3>
+                <p>Rp 180.000</p>
+                <button>Tambah ke Keranjang</button>
             </div>
-        </section>
 
-    </main>
+            <!-- Rok -->
+            <div class="produk-item">
+                <img src="https://i.pinimg.com/1200x/67/32/fa/6732fa7d0ccd01428e9c72927caf2660.jpg" alt="Rok Pendek Gemes" width="100%">
+                <h3>Rok Pendek Gemes</h3>
+                <p>Rp 120.000</p>
+                <button>Tambah ke Keranjang</button>
+            </div>
+
+            <!-- Baju -->
+            <div class="produk-item">
+                <img src="https://i.pinimg.com/1200x/7a/aa/62/7aaa625924dd0e2b60fbb9bd47ed7d49.jpg" alt="Baju Gemes" width="100%">
+                <h3>Baju Gemes</h3>
+                <p>Rp 140.000</p>
+                <button>Tambah ke Keranjang</button>
+            </div>
+
+            <!-- Tas -->
+            <div class="produk-item">
+                <img src="https://i.pinimg.com/1200x/ae/b0/67/aeb067aec5f6165729100e9e549efcc4.jpg" alt="Tas Gemes" width="100%">
+                <h3>Tas Gemes</h3>
+                <p>Rp 160.000</p>
+                <button>Tambah ke Keranjang</button>
+            </div>
+
+        </div>
+    </section>
 
     <!-- FOOTER -->
     <footer>
-        <section id="kontak">
-            <h3>Kontak Kami</h3>
-            <p>Email: girlsfun@email.com</p>
-            <p>Telp: 0812-3456-7890</p>
-        </section>
-
-        <p>&copy; 2026 Girl's Just Wanna Have Fun. All rights reserved.</p>
+        <p>Kontak: girlsfun@email.com | 0812-3456-7890</p>
+        <p>&copy; 2026 Girl's Just Wanna Have Fun</p>
     </footer>
 
 </body>
